@@ -73,7 +73,7 @@ const Landing = () => {
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2 text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent">
             <CheckSquare className="h-7 w-7 text-primary" />
-            TaskFlow
+            TaskUp
           </div>
           <div className="flex gap-3">
             {isSignedIn ? (
